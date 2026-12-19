@@ -27,7 +27,7 @@ const time = (start: number) => {
 
 const colorStatus = (status: number, colorEnabled: boolean) => {
   if (colorEnabled) {
-    switch ((status / 100) | 0) {
+    switch (Math.trunc(status / 100)) {
       case 5: // red = error
         return `\x1b[31m${status}\x1b[0m`
       case 4: // yellow = warning
