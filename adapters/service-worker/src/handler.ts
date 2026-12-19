@@ -17,18 +17,18 @@ export type HandleOptions = {
  */
 export const handle = <E extends Env, S extends Schema, BasePath extends string>(
   app: Hono<E, S, BasePath>,
-  opts: HandleOptions = {
+  {
     // To use `fetch` on a Service Worker correctly, bind it to `globalThis`.
-    fetch: globalThis.fetch.bind(globalThis),
-  }
+    fetch: optsFetch = globalThis.fetch.bind(globalThis),
+  }: HandleOptions = {}
 ): Handler => {
   return (evt) => {
     evt.respondWith(
       (async () => {
         // @ts-expect-error Passing FetchEvent but app.fetch expects ExecutionContext
         const res = await app.fetch(evt.request, {}, evt)
-        if (opts.fetch && res.status === 404) {
-          return await opts.fetch(evt.request)
+        if (optsFetch && res.status === 404) {
+          return await optsFetch(evt.request)
         }
         return res
       })()
