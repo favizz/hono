@@ -48,4 +48,7 @@ async function main() {
   console.log(JSON.stringify(benchmark, null, 2))
 }
 
-main()
+main().catch((error) => {
+  console.error(error)
+  process.exitCode = 1
+})
