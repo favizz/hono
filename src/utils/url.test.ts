@@ -356,7 +356,7 @@ describe('url', () => {
         name: 'sam',
       })
       searchParams = new URLSearchParams('?name=sam=tom')
-      expect(getQueryParam('name', searchParams.get('name')?.toString()))
+      expect(getQueryParam('name', searchParams.get('name')?.toString())).toBe(undefined)
     })
   })
 
