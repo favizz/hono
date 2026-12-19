@@ -246,7 +246,7 @@ type HandleOptions = {
  */
 export const handle = <E extends Env = Env, S extends Schema = {}, BasePath extends string = '/'>(
   app: Hono<E, S, BasePath>,
-  { isContentTypeBinary }: HandleOptions = { isContentTypeBinary: undefined }
+  { isContentTypeBinary }: HandleOptions = {}
 ): (<L extends LambdaEvent>(
   event: L,
   lambdaContext?: LambdaContext
