@@ -217,7 +217,7 @@ const _getQueryParam = (
     }
     while (keyIndex !== -1) {
       const trailingKeyCode = url.charCodeAt(keyIndex + key.length + 1)
-      if (trailingKeyCode === 61 || trailingKeyCode === 38 || isNaN(trailingKeyCode)) {
+      if (trailingKeyCode === 61 || trailingKeyCode === 38 || Number.isNaN(trailingKeyCode)) {
         // An earlier encoded key may decode to the same name.
         if (
           keyIndex > queryIndex &&
