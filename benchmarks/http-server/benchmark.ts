@@ -264,7 +264,7 @@ const main = async () => {
     }
 
     // Format numbers
-    const format = (num: number) => num.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+    const format = (num: number) => num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
     const formatChange = (change: string) => (Number(change) >= 0 ? '+' : '') + change + '%'
 
     // Generate table data
