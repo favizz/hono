@@ -23,7 +23,7 @@ export const stream = (
 
   // in bun, `c` is destroyed when the request is returned, so hold it until the end of streaming
   contextStash.set(stream.responseReadable, c)
-  ;(async () => {
+  void (async () => {
     try {
       await cb(stream)
     } catch (e) {
