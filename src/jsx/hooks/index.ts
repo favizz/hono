@@ -170,7 +170,7 @@ export const useDeferredValue: UseDeferredValue = <T>(value: T, ...rest: [T | un
   }
   setValues([values[0], value])
   updateHook = undefined
-  pendingStack.pop()
+  void pendingStack.pop()
 
   return values[0]
 }
