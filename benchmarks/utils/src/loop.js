@@ -8,7 +8,7 @@ group('loop', () => {
   bench('map', () => {
     const newArr = []
     arr.map((e) => {
-      newArr.push(e)
+      return newArr.push(e)
     })
   })
 
