@@ -228,7 +228,7 @@ export const useState: UseStateType = <T>(
                 if (lastVC !== node.vC) {
                   return
                 }
-                update([pendingType === 3 ? 1 : 0, false, localUpdateHook as UpdateHook], node)
+                void update([pendingType === 3 ? 1 : 0, false, localUpdateHook as UpdateHook], node)
               })
             }
 
