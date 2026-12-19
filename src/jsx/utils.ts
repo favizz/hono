@@ -145,7 +145,7 @@ const hasUnsafeStyleValue = (value: string): boolean => {
       if (end === -1) {
         return true
       }
-      i = end + 1
+      i += end + 1 - i
     } else if (c === 0x22 || c === 0x27) {
       quote = c
     } else if (c === 0x28) {
