@@ -253,7 +253,7 @@ export const isContentTypeBinary = (contentType: string): boolean => {
     return true
   }
 
-  return !/^text\/(?:plain|html|css|javascript|csv)|(?:\/|\+)(?:json|xml)\s*(?:;|$)/i.test(
+  return !/(?:^text\/(?:plain|html|css|javascript|csv))|(?:\/|\+)(?:json|xml)\s*(?:;|$)/i.test(
     contentType
   )
 }
