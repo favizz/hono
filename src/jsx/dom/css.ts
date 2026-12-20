@@ -36,14 +36,15 @@ const splitRule = (rule: string): string[] => {
     if (char === "'" || char === '"') {
       const quote = char
       i++
-      for (; i < len; i++) {
+      while (i < len) {
         if (rule[i] === '\\') {
-          i++
+          i += 2
           continue
         }
         if (rule[i] === quote) {
           break
         }
+        i++
       }
       continue
     }
