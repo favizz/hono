@@ -92,7 +92,7 @@ export const createCssJsxDomObjects: CreateCssJsxDomObjectsType = ({ id }) => {
   const insertRule = (className: string, styleString: string) => {
     const [sheet, addedStyles] = findStyleSheet()
     if (!sheet || !addedStyles) {
-      Promise.resolve().then(() => {
+      void Promise.resolve().then(() => {
         if (!findStyleSheet()[0]) {
           throw new Error('style sheet not found')
         }
