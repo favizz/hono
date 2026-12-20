@@ -27,7 +27,7 @@ export const buildPage = ({ jsx, Fragment }: { jsx: any; Fragment: any }) => {
   )
 
   return () => (
-    <html>
+    <html lang='en'>
       <body>
         <Content />
         <Form />
