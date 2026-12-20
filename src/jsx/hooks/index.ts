@@ -107,7 +107,7 @@ const runCallback = (type: PendingType, callback: Function): void => {
   try {
     const res = callback()
     if (res instanceof Promise) {
-      res.then(resolve, resolve)
+      void res.then(resolve, resolve)
     } else {
       resolve!()
     }
