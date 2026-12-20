@@ -31,7 +31,7 @@ export const Suspense: FC<PropsWithChildren<{ fallback: any }>> = (({
     if (!(err instanceof Promise)) {
       throw err
     }
-    err.finally(retry)
+    void err.finally(retry)
     // A falsy return means "not handled", so wrap `null` and `false` to keep them as a fallback
     return fallback || jsx(Fragment, { children: fallback })
   }
