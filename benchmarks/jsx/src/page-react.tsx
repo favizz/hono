@@ -21,7 +21,7 @@ export const buildPage = ({ jsx, Fragment }: { jsx: any; Fragment: any }) => {
       <input type='text' value='1234567890 < 1234567891' readOnly tabIndex={1} />
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={true} tabIndex={2} />
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={true} tabIndex={3} />
-      <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={4} />
+      <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={0} />
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={5} />
     </form>
   )
