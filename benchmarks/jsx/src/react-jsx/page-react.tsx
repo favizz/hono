@@ -21,7 +21,7 @@ export const buildPage = () => {
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={true} tabIndex={0} />
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={true} tabIndex={0} />
       <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={0} />
-      <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={5} />
+      <input type='checkbox' value='1234567890 < 1234567891' defaultChecked={false} tabIndex={0} />
     </form>
   )
 
