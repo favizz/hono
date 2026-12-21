@@ -37,7 +37,7 @@ export const stream = (
         console.error(e)
       }
     } finally {
-      stream.close()
+      await stream.close()
     }
   })()
 
