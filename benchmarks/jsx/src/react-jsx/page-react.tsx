@@ -26,7 +26,7 @@ export const buildPage = () => {
   )
 
   return () => (
-    <html>
+    <html lang='en'>
       <body>
         <Content />
         <Form />
