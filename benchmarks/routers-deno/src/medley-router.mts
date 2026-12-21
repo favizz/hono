@@ -14,6 +14,6 @@ export const medleyRouter: RouterInterface = {
   name,
   match: (route) => {
     const match = router.find(route.path)
-    match.store[route.method] // get handler
+    return match.store[route.method] // get handler
   },
 }
