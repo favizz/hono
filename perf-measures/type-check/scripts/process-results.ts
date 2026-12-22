@@ -29,7 +29,7 @@ async function main() {
       metrics.push({
         key: toKebabCase(name?.trim()),
         name: name?.trim(),
-        value: parseFloat(number),
+        value: Number.parseFloat(number),
         unit: unit || undefined,
       })
     } else {
