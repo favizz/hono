@@ -210,7 +210,7 @@ export const useState: UseStateType = <T>(
             PendingType | 3,
             Promise<void>,
           ]
-          Promise.all([
+          void Promise.all([
             pendingType === 3
               ? node
               : update([pendingType, false, localUpdateHook as UpdateHook], node),
