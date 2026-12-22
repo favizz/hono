@@ -36,7 +36,7 @@ async function main() {
       metrics.push({
         key: toKebabCase(name?.trim()),
         name: name?.trim(),
-        value: parseFloat(value?.trim()),
+        value: Number.parseFloat(value?.trim()),
       })
     }
   }
