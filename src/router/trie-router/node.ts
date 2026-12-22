@@ -177,12 +177,11 @@ export class Node<T> {
                 )
               }
 
-              for (const _ in child.#children) {
+              if (Object.keys(child.#children).length > 0) {
                 child.#params = params
                 const componentCount = m[0].match(/\//g)?.length ?? 0
                 const targetCurNodes = (curNodesQueue[componentCount] ||= [])
                 targetCurNodes.push(child)
-                break
               }
 
               continue
