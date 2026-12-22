@@ -18,7 +18,7 @@ const validAttributeNameCacheMax = 1024
 // reject HTML parser-control tag starters ('!' for comments/doctype, '?' for
 // processing instructions) in addition to the shared invalid-char set
 // eslint-disable-next-line no-control-regex
-const invalidTagNameCharRe = /^[!?]|[\s"'<>/=`\\\x00-\x1f\x7f-\x9f]/
+const invalidTagNameCharRe = /(?:^[!?])|[\s"'<>/=`\\\x00-\x1f\x7f-\x9f]/
 const validTagNameCache = new Set<unknown>()
 const validTagNameCacheMax = 256
 
