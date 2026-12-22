@@ -915,7 +915,7 @@ export const update = async (
     resolve as UpdateMapResolve,
     () => {
       if (context[2]) {
-        context[2](context, node, (context) => {
+        void context[2](context, node, (context) => {
           updateSync(context, node)
         }).then(() => (resolve as UpdateMapResolve)(node))
       } else {
