@@ -235,7 +235,7 @@ export const useState: UseStateType = <T>(
             requestAnimationFrame(addUpdateTask)
           })
         } else {
-          update([0, false, localUpdateHook as UpdateHook], node)
+          void update([0, false, localUpdateHook as UpdateHook], node)
         }
       }
     },
