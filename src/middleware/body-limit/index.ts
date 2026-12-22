@@ -100,7 +100,7 @@ export const bodyLimit = (options: BodyLimitOptions): MiddlewareHandler => {
       buffer.set(value, offset)
     }
 
-    c.req.raw = new Request(c.req.raw, { body: buffer.subarray(0, size) })
+    c.req.raw = new Request(c.req.raw, { method: c.req.raw.method, body: buffer.subarray(0, size) })
 
     return next()
   }
