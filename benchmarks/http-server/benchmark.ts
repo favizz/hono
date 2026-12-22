@@ -207,7 +207,7 @@ const runBenchmark = async (appPath: string, name: string) => {
 
         const match = result.stdout.match(/Reqs\/sec\s+(\d+[.|,]\d+)/)
         if (match) {
-          runResults.push(parseFloat(match[1].replace(',', '')))
+          runResults.push(Number.parseFloat(match[1].replace(',', '')))
         } else {
           console.log('❌ Failed to parse result')
           runResults.push(0)
