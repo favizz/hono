@@ -69,7 +69,7 @@ export const bodyLimit = (options: BodyLimitOptions): MiddlewareHandler => {
 
     if (hasContentLength && !hasTransferEncoding) {
       // Only Content-Length present - we can trust it
-      const contentLength = parseInt(c.req.raw.headers.get('content-length') || '0', 10)
+      const contentLength = Number.parseInt(c.req.raw.headers.get('content-length') || '0', 10)
       return contentLength > maxSize ? onError(c) : next()
     }
 
