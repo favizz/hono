@@ -176,8 +176,7 @@ export const resolveCallback = async (
   const resStr = Promise.all(callbacks.map((c) => c({ phase, buffer, context }))).then((res) =>
     Promise.all(
       res
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        .filter<string>(Boolean as any)
+        .filter<string>((s): s is string => Boolean(s))
         .map((str) => resolveCallback(str, phase, false, context, buffer))
     ).then(() => (buffer as [string])[0])
   )
