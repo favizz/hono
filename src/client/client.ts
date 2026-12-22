@@ -201,7 +201,7 @@ export const hc = <T extends Hono<any, any, any>, Prefix extends string = string
       if (method === 'url') {
         return new URL(result)
       }
-      return result.slice(baseUrl.replace(/\/+$/, '').length).replace(/^\/?/, '/')
+      return result.slice(baseUrl.replace(/(?<!\/)\/+$/, '').length).replace(/^\/?/, '/')
     }
     if (method === 'ws') {
       const normalizedUrl = removeIndexString(url)
