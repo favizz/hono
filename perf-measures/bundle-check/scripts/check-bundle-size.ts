@@ -30,7 +30,7 @@ async function main() {
     metrics.push({
       key: 'bundle-size-kb',
       name: 'Bundle Size (KB)',
-      value: parseFloat((bundleSize / 1024).toFixed(2)),
+      value: Number.parseFloat((bundleSize / 1024).toFixed(2)),
       unit: 'K',
     })
 
