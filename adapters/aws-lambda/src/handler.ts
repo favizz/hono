@@ -680,7 +680,7 @@ const isLatticeEventV2 = (event: LambdaEvent): event is LatticeProxyEventV2 => {
  */
 export const defaultIsContentTypeBinary = (contentType: string): boolean => {
   if (
-    /^application\/vnd\.(?:apple\.installer|mozilla\.xul)\+xml\s*(?:;|$)|;\s*charset=(?!"?utf-?8"?\s*(?:;|$))/i.test(
+    /(?:^application\/vnd\.(?:apple\.installer|mozilla\.xul)\+xml\s*(?:;|$))|;\s*charset=(?!"?utf-?8"?\s*(?:;|$))/i.test(
       contentType
     )
   ) {
