@@ -15,7 +15,7 @@ enum LogPrefix {
 const humanize = (times: string[]) => {
   const [delimiter, separator] = [',', '.']
 
-  const orderTimes = times.map((v) => v.replace(/(\d)(?=(\d\d\d)+(?!\d))/g, '$1' + delimiter))
+  const orderTimes = times.map((v) => v.replace(/(\d)(?=(\d\d\d){1,10}(?!\d))/g, '$1' + delimiter))
 
   return orderTimes.join(separator)
 }
